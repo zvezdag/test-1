@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofoli — Aplikacione & Video Kreative</title>
+  <meta name="description" content="Portofoli ynë: aplikacione si Flota (menaxhim flote) dhe video kreative. Na kontaktoni për projektin tuaj." />
+  <meta property="og:title" content="Portofoli — Aplikacione & Video Kreative" />
+  <meta property="og:description" content="Ndërtojmë aplikacione dhe krijojmë video që lënë gjurmë." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo"><span class="logo-dot"></span><span data-brand></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#aplikacionet">Aplikacionet</a>
+      <a href="#video">Video</a>
+      <a href="#sherbimet">Shërbimet</a>
+      <a href="#procesi">Procesi</a>
+      <a href="#kontakt" class="btn btn-small">Na punëso</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menyja"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal"><span class="pulse"></span> I disponueshëm për projekte të reja</p>
+        <h1 class="reveal">
+          Ndërtojmë <span class="grad">aplikacione</span><br />
+          &amp; krijojmë <span class="grad-2">video</span><br />
+          që lënë gjurmë.
+        </h1>
+        <p class="lead reveal">Nga sisteme si <strong>Flota</strong> për menaxhimin e automjeteve, deri te reklama dhe reels që bëhen virale — e kthejmë idenë tënde në diçka që punon dhe bie në sy.</p>
+        <div class="hero-cta reveal">
+          <a href="#kontakt" class="btn">Fillo një projekt →</a>
+          <a href="#aplikacionet" class="btn btn-ghost">Shiko punët</a>
+        </div>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>APLIKACIONE ✦ VIDEO ✦ REKLAMA ✦ REELS ✦ DRON ✦ UI/UX ✦ FAQE INTERNETI ✦ </span>
+          <span>APLIKACIONE ✦ VIDEO ✦ REKLAMA ✦ REELS ✦ DRON ✦ UI/UX ✦ FAQE INTERNETI ✦ </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPS -->
+    <section id="aplikacionet" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">01 — Aplikacionet</span>
+          <h2>Produkte që zgjidhin probleme reale</h2>
+        </div>
+        <div id="apps" class="apps"></div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video" class="section section-dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">02 — Video</span>
+          <h2>Histori në lëvizje</h2>
+          <p class="muted">Kliko një video për ta parë.</p>
+        </div>
+        <div class="filters reveal" id="filters"></div>
+        <div class="videos" id="videos"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="sherbimet" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">03 — Shërbimet</span>
+          <h2>Çfarë mund të bëjmë për ty</h2>
+        </div>
+        <div class="services" id="services"></div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="procesi" class="section section-dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">04 — Procesi</span>
+          <h2>Si punojmë</h2>
+        </div>
+        <ol class="process">
+          <li class="reveal"><b>01</b><h3>Bisedojmë</h3><p>Dëgjojmë idenë, qëllimin dhe buxhetin tënd.</p></li>
+          <li class="reveal"><b>02</b><h3>Planifikojmë</h3><p>Ofertë e qartë, afate dhe skicë e parë.</p></li>
+          <li class="reveal"><b>03</b><h3>Krijojmë</h3><p>Zhvillim, xhirim e montazh — me përditësime të shpeshta.</p></li>
+          <li class="reveal"><b>04</b><h3>Dorëzojmë</h3><p>Publikim, trajnim dhe mbështetje pas dorëzimit.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontakt" class="section contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="tag">05 — Kontakt</span>
+          <h2>Ke një projekt?<br /><span class="grad">Le ta bëjmë bashkë.</span></h2>
+          <p class="muted">Shkruaj pak për projektin dhe të kthejmë përgjigje brenda 24 orëve.</p>
+          <div class="contact-links">
+            <a id="mailLink" class="contact-card"><span>✉️</span><div><small>Email</small><b data-email></b></div></a>
+            <a id="waLink" class="contact-card" target="_blank" rel="noopener"><span>💬</span><div><small>WhatsApp</small><b>Shkruaj tani</b></div></a>
+          </div>
+          <div class="socials" id="socials"></div>
+        </div>
+        <form class="form reveal" name="kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+          <input type="hidden" name="form-name" value="kontakt" />
+          <p hidden><label>Mos e plotëso: <input name="bot-field" /></label></p>
+          <label>Emri<input name="emri" required placeholder="Emri yt" /></label>
+          <label>Email<input name="email" type="email" required placeholder="ti@email.com" /></label>
+          <label>Çfarë të duhet?
+            <select name="sherbimi">
+              <option>Aplikacion</option>
+              <option>Video / Reklamë</option>
+              <option>Social Media</option>
+              <option>Faqe interneti</option>
+              <option>Tjetër</option>
+            </select>
+          </label>
+          <label>Mesazhi<textarea name="mesazhi" rows="4" required placeholder="Më trego për projektin…"></textarea></label>
+          <button class="btn" type="submit">Dërgo mesazhin →</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <span data-brand></span></span>
+      <span data-location></span>
+      <a href="#top">Kthehu lart ↑</a>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <button class="modal-close" data-close aria-label="Mbyll">✕</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <h3 id="modalTitle"></h3>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
