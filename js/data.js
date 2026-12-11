@@ -69,7 +69,7 @@ window.PORTFOLIO = {
      category: duhet të jetë një nga videoCategories */
   videoCategories: ["Të gjitha", "Reklama", "Social Media", "Muzikë", "Dron", "Evente"],
   videos: [
-    { title: "Reklamë për restorant", category: "Reklama", duration: "0:45", youtube: "", file: "", thumb: "", hue: 12 },
+    { title: "Hoteli", category: "Reklama", duration: "", youtube: "JJEAjPqK_sl", file: "", thumb: "", hue: 12 },
     { title: "Seri Reels për brand mode", category: "Social Media", duration: "0:30", youtube: "", file: "", thumb: "", hue: 300 },
     { title: "Videoklip muzikor", category: "Muzikë", duration: "3:20", youtube: "", file: "", thumb: "", hue: 260 },
     { title: "Pamje nga ajri — bregdeti", category: "Dron", duration: "1:15", youtube: "", file: "", thumb: "", hue: 190 },
