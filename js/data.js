@@ -72,10 +72,11 @@ window.PORTFOLIO = {
   videos: [
     { title: "Hoteli", category: "Reklama", duration: "", youtube: "JJEAjPqK_sI", file: "", thumb: "", hue: 12 },
     { title: "Short #1", category: "Social Media", duration: "", youtube: "bNYlKufhvx4", vertical: true, file: "", thumb: "", hue: 300 },
+    { title: "Short #2", category: "Social Media", duration: "", youtube: "JstaNBH9YPE", vertical: true, file: "", thumb: "", hue: 150 },
+    { title: "Short #3", category: "Social Media", duration: "", youtube: "a3O7jY6jCjc", vertical: true, file: "", thumb: "", hue: 200 },
     { title: "Videoklip muzikor", category: "Muzikë", duration: "3:20", youtube: "", file: "", thumb: "", hue: 260 },
     { title: "Pamje nga ajri — bregdeti", category: "Dron", duration: "1:15", youtube: "", file: "", thumb: "", hue: 190 },
-    { title: "Dasma — highlight", category: "Evente", duration: "4:00", youtube: "", file: "", thumb: "", hue: 340 },
-    { title: "Short #2", category: "Social Media", duration: "", youtube: "JstaNBH9YPE", vertical: true, file: "", thumb: "", hue: 150 }
+    { title: "Dasma — highlight", category: "Evente", duration: "4:00", youtube: "", file: "", thumb: "", hue: 340 }
   ],
 
   services: [
