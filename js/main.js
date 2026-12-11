@@ -101,6 +101,7 @@
     if (v.youtube) media.innerHTML = `<iframe src="https://www.youtube.com/embed/${esc(v.youtube)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
     else if (v.file) media.innerHTML = `<video src="${esc(v.file)}" controls autoplay playsinline></video>`;
     else media.innerHTML = `<div class="empty"><b>Video po vjen së shpejti 🎬</b>Shto ID-në e YouTube te <code>js/data.js</code> → <code>youtube: "..."</code></div>`;
+    modal.classList.toggle("vertical", !!v.vertical);
     $("#modalTitle").textContent = v.title;
     modal.classList.add("open"); modal.setAttribute("aria-hidden", "false");
   };
