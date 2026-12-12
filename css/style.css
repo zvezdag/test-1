@@ -145,6 +145,8 @@ h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
 .car.c1 { offset-path: path("M10 120 C 80 40, 150 140, 220 60 S 330 30, 380 90"); animation: drive 7s linear infinite; }
 .car.c2 { background: var(--a2); box-shadow: 0 0 0 6px rgba(255,77,141,.2), 0 0 18px var(--a2); top: 30%; left: 60%; animation: blink 2s infinite; }
 .car.c3 { background: #febc2e; box-shadow: 0 0 0 6px rgba(254,188,46,.2); top: 70%; left: 25%; animation: blink 2.6s infinite; }
+.kpi b { white-space: nowrap; font-size: clamp(12px, 3.3vw, 15px) !important; }
+.kpi b.in { color: var(--a3); } .kpi b.out { color: var(--a2); }
 .fleet-list { display: grid; gap: 6px; align-content: start; }
 .fl-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 9px 10px; border-radius: 8px; background: rgba(255,255,255,.04); font-size: 11px; }
 .fl-row b { font: 600 12px var(--font-d); letter-spacing: .04em; }

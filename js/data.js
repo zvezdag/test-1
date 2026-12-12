@@ -28,10 +28,10 @@ window.PORTFOLIO = {
   apps: [
     {
       name: "Flota",
-      type: "Menaxhim flote · Web + Mobile",
+      type: "Financa e flotës · Web + Mobile",
       description:
-        "Platformë për menaxhimin e automjeteve: shoferët, mirëmbajtja dhe raporte automatike — gjithçka në një panel.",
-      features: ["Regjistri i automjeteve & shoferëve", "Kujtesa për servis & siguracion", "Raporte PDF/Excel"],
+        "Aplikacion për financat e flotës: çdo shofer e punëtor regjistron hyrjet dhe daljet ditore, ndërsa ti e sheh bilancin e secilit dhe të gjithë biznesit në një vend.",
+      features: ["Hyrjet & daljet ditore për çdo shofer", "Bilanci i çdo punëtori", "Përmbledhje ditore & mujore", "Pasqyrë e qartë e fitimit"],
       tech: ["React", "Node.js", "PostgreSQL"],
       mockup: "fleet",
       image: "",

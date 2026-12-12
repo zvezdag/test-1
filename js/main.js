@@ -27,12 +27,12 @@
           <div class="mock-side"><span></span><span></span><span></span><span></span><span></span></div>
           <div class="mock-main">
             <div class="kpis">
-              <div class="kpi"><b>48</b>Automjete</div>
-              <div class="kpi"><b>3</b>Servis këtë javë</div>
-              <div class="kpi"><b>52</b>Shoferë</div>
+              <div class="kpi"><b class="in">+1 240 €</b>Hyrje sot</div>
+              <div class="kpi"><b class="out">−380 €</b>Dalje sot</div>
+              <div class="kpi"><b>860 €</b>Bilanci</div>
             </div>
             <div class="fleet-list">
-              ${[["AB 123 CD", "Servis në 5 ditë", "warn"], ["KS 456 EF", "Në rregull", "ok"], ["TR 789 GH", "Siguracioni skadon", "alert"], ["PR 321 JK", "Në rregull", "ok"]]
+              ${[["Arben K.", "+320 €", "ok"], ["Driton M.", "−45 € naftë", "alert"], ["Besnik R.", "+280 €", "ok"], ["Fatos L.", "−120 € servis", "alert"]]
                 .map(([p, t, c]) => `<div class="fl-row"><b>${p}</b><span class="fl-tag ${c}">${t}</span></div>`).join("")}
             </div>
           </div>
