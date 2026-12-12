@@ -31,7 +31,7 @@ window.PORTFOLIO = {
       type: "Financa e flotës · Web + Mobile",
       description:
         "Aplikacion për financat e flotës: çdo shofer e punëtor regjistron hyrjet dhe daljet ditore, ndërsa ti e sheh bilancin e secilit dhe të gjithë biznesit në një vend.",
-      features: ["Hyrjet & daljet ditore për çdo shofer", "Bilanci i çdo punëtori", "Përmbledhje ditore & mujore", "Pasqyrë e qartë e fitimit"],
+      features: ["Hyrjet & daljet ditore për çdo shofer", "Bilanci i çdo punëtori", "Shpenzimet sipas makinës", "Përmbledhje ditore & mujore", "Pasqyrë e qartë e fitimit"],
       tech: ["React", "Node.js", "PostgreSQL"],
       mockup: "fleet",
       image: "",
