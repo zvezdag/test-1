@@ -29,7 +29,7 @@
             <div class="kpis">
               <div class="kpi"><b>48</b>Automjete</div>
               <div class="kpi"><b>3</b>Servis këtë javë</div>
-              <div class="kpi"><b>-18%</b>Karburant</div>
+              <div class="kpi"><b>52</b>Shoferë</div>
             </div>
             <div class="fleet-list">
               ${[["AB 123 CD", "Servis në 5 ditë", "warn"], ["KS 456 EF", "Në rregull", "ok"], ["TR 789 GH", "Siguracioni skadon", "alert"], ["PR 321 JK", "Në rregull", "ok"]]

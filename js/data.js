@@ -30,8 +30,8 @@ window.PORTFOLIO = {
       name: "Flota",
       type: "Menaxhim flote · Web + Mobile",
       description:
-        "Platformë për menaxhimin e automjeteve: shoferët, karburanti, mirëmbajtja dhe raporte automatike — gjithçka në një panel.",
-      features: ["Regjistri i automjeteve & shoferëve", "Kujtesa për servis & siguracion", "Kontroll karburanti", "Raporte PDF/Excel"],
+        "Platformë për menaxhimin e automjeteve: shoferët, mirëmbajtja dhe raporte automatike — gjithçka në një panel.",
+      features: ["Regjistri i automjeteve & shoferëve", "Kujtesa për servis & siguracion", "Raporte PDF/Excel"],
       tech: ["React", "Node.js", "PostgreSQL"],
       mockup: "fleet",
       image: "",
