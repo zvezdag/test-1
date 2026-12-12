@@ -145,6 +145,13 @@ h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
 .car.c1 { offset-path: path("M10 120 C 80 40, 150 140, 220 60 S 330 30, 380 90"); animation: drive 7s linear infinite; }
 .car.c2 { background: var(--a2); box-shadow: 0 0 0 6px rgba(255,77,141,.2), 0 0 18px var(--a2); top: 30%; left: 60%; animation: blink 2s infinite; }
 .car.c3 { background: #febc2e; box-shadow: 0 0 0 6px rgba(254,188,46,.2); top: 70%; left: 25%; animation: blink 2.6s infinite; }
+.fleet-list { display: grid; gap: 6px; align-content: start; }
+.fl-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 9px 10px; border-radius: 8px; background: rgba(255,255,255,.04); font-size: 11px; }
+.fl-row b { font: 600 12px var(--font-d); letter-spacing: .04em; }
+.fl-tag { padding: 2px 8px; border-radius: 999px; font-size: 10px; white-space: nowrap; }
+.fl-tag.ok { background: rgba(0,224,198,.15); color: var(--a3); }
+.fl-tag.warn { background: rgba(254,188,46,.15); color: #febc2e; }
+.fl-tag.alert { background: rgba(255,77,141,.15); color: var(--a2); }
 .shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .shop-item { border-radius: 8px; background: rgba(255,255,255,.04); padding: 6px; }
 .shop-item div { height: 58px; border-radius: 6px; margin-bottom: 6px; }

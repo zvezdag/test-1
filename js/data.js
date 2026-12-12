@@ -30,9 +30,9 @@ window.PORTFOLIO = {
       name: "Flota",
       type: "Menaxhim flote · Web + Mobile",
       description:
-        "Platformë për menaxhimin e automjeteve: gjurmim GPS në kohë reale, shoferët, karburanti, mirëmbajtja dhe raporte automatike — gjithçka në një panel.",
-      features: ["Gjurmim GPS live", "Kujtesa për servis & siguracion", "Kontroll karburanti", "Raporte PDF/Excel"],
-      tech: ["React", "Node.js", "PostgreSQL", "Maps API"],
+        "Platformë për menaxhimin e automjeteve: shoferët, karburanti, mirëmbajtja dhe raporte automatike — gjithçka në një panel.",
+      features: ["Regjistri i automjeteve & shoferëve", "Kujtesa për servis & siguracion", "Kontroll karburanti", "Raporte PDF/Excel"],
+      tech: ["React", "Node.js", "PostgreSQL"],
       mockup: "fleet",
       image: "",
       link: "#kontakt",

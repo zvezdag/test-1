@@ -28,15 +28,12 @@
           <div class="mock-main">
             <div class="kpis">
               <div class="kpi"><b>48</b>Automjete</div>
-              <div class="kpi"><b>36</b>Në lëvizje</div>
+              <div class="kpi"><b>3</b>Servis këtë javë</div>
               <div class="kpi"><b>-18%</b>Karburant</div>
             </div>
-            <div class="map">
-              <svg viewBox="0 0 400 160" preserveAspectRatio="none">
-                <defs><linearGradient id="rg"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#00e0c6"/></linearGradient></defs>
-                <path class="route" d="M10 120 C 80 40, 150 140, 220 60 S 330 30, 380 90"/>
-              </svg>
-              <span class="car c1"></span><span class="car c2"></span><span class="car c3"></span>
+            <div class="fleet-list">
+              ${[["AB 123 CD", "Servis në 5 ditë", "warn"], ["KS 456 EF", "Në rregull", "ok"], ["TR 789 GH", "Siguracioni skadon", "alert"], ["PR 321 JK", "Në rregull", "ok"]]
+                .map(([p, t, c]) => `<div class="fl-row"><b>${p}</b><span class="fl-tag ${c}">${t}</span></div>`).join("")}
             </div>
           </div>
         </div></div>`,
